@@ -1,4 +1,4 @@
-Edit the name of an entry: click on legend and edit in place: Remove and readd label as needed.
+Edit the name of an entry: click on legend and edit in place: Remove and add label as needed.
 
 When entry is updated make sure name is no duplicate, and if it is, append a counter.  Counter should be max of highest counter in current data set.  Should replace current mechanism for new tech entry.
 

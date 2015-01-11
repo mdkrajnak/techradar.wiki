@@ -14,4 +14,6 @@ Clean up redrawing logic, current scheme redraws whole radar each time.
 
 Drag/reposition legends.
 
+Make data flow more reactive.
+
 Add "Save Baseline" and "Diff to Baseline" Options to show radar motion.

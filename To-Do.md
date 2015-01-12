@@ -1,6 +1,12 @@
-Edit the name of an entry: click on legend and edit in place: Remove and add label as needed.
+Update the entry key when the technology name is changed.
+  * Consider automatically creating key and text ids for cross reference and update purposes.
+  * A robust data flow system would automatically handle this.
 
-When entry is updated make sure name is no duplicate, and if it is, append a counter.  Counter should be max of highest counter in current data set.  Should replace current mechanism for new tech entry.
+
+Unique technology names
+  * When entry is updated make sure name is no duplicate, and if it is, append a counter.  
+  * Counter should be max of highest counter in current data set.  
+  * Should replace current mechanism for new tech entry.
 
 Data bindings: legend, quadrant titles, title.
 
@@ -16,4 +22,4 @@ Drag/reposition legends.
 
 Make data flow more reactive.
 
-Add "Save Baseline" and "Diff to Baseline" Options to show radar motion.
+Compare to Radar feature: Choose a different radar and added or changed targets from comparison are highlighted.

@@ -23,3 +23,5 @@ Each quadrant list in the legend should be dragable and placed anywhere on the v
 
 
 Compare to Radar feature: Choose a different radar and added or changed targets from comparison are highlighted.
+
+Firefox port: Work around for svg text centering bug that doesn't vercially center text in radar blips.

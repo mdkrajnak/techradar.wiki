@@ -1,12 +1,6 @@
-Add navicon with load/save menu.
+Add load/save logic for menu items.
 
-Rearrange legends, break single legend list into 4 and arrange around radar.
-
-Clean up data bindings for entry name changes: legend->data->radar.
-
-Clean up data binding of entry locations and new entries: radar->data->legend.
-
-Change CSS for legend so it does not "wrap", should scroll right if gets too long.
+Fix legend layout, various problems: too narrow, layout wrt header quirky, etc.
 
 Create a shim to read the data from various sources including local disk (for development or plugin) or remote server via REST.
 
